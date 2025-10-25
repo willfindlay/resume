@@ -792,6 +792,11 @@
         #box[#email-icon#h(0.3em)#link("mailto:" + author.email)[#author.email]]
       ]
     }
+    if ("homepage" in author) {
+      author_list.push[
+        #box[#homepage-icon#h(0.3em)#link("https://" + author.homepage)[#author.homepage]]
+      ]
+    }
     if ("github" in author) {
       author_list.push[
         #box[#github-icon#h(0.3em)#link("https://github.com/" + author.github)[#author.github]]

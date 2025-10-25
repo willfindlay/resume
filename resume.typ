@@ -38,37 +38,44 @@
 = Experience
 
 #resume-entry(
-  title: "Senior Software Engineer",
-  location: "Example City, EX",
-  date: "2019 - Present",
-  description: "Example, Inc.",
-  title-link: "https://github.com/DeveloperPaul123",
+  title: "Senior Software Engineer (Level 10)",
+  location: "Kanata, ON (Remote)",
+  date: "2024 - Present",
+  description: "Cisco Systems, Inc.",
+  title-link: "https://github.com/will-isovalent",
 )
 
 #resume-item[
-  - #lorem(20)
+  - #lorem(17)
+  - #lorem(10)
   - #lorem(15)
-  - #lorem(25)
 ]
 
 #resume-entry(
   title: "Software Engineer",
-  location: "Example City, EX",
-  date: "2011 - 2019",
-  description: "Previous Company, Inc.",
+  location: "Kanata, ON (Remote)",
+  date: "2021 - 2024",
+  description: "Isovalent, Inc.",
+  title-link: "https://github.com/will-isovalent",
 )
 
 #resume-item[
-  // content doesn't have to be bullet points
-  #lorem(72)
+  - #lorem(17)
+  - #lorem(10)
+  - #lorem(15)
 ]
 
-#resume-entry(title: "Intern", location: "Example City, EX")
+#resume-entry(
+  title: "Head Teaching Assistant - Operating Systems",
+  location: "Ottawa, ON",
+  date: "2018 - 2021",
+  description: "Carleton University",
+)
 
 #resume-item[
-  - #lorem(20)
+  - #lorem(17)
+  - #lorem(10)
   - #lorem(15)
-  - #lorem(25)
 ]
 
 = Projects
@@ -154,3 +161,5 @@
   - #lorem(15)
   - #lorem(25)
 ]
+
+=== Awards
